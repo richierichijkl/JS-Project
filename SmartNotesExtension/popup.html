@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lecture Highlighter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+   <h3>📘 Lecture Notes</h3>
+
+  <!-- IMAGE SECTION -->
+  <div class="section">
+    <label class="file-label">
+      📷 Add Image / Diagram
+      <input type="file" id="imageInput" accept="image/*" hidden />
+    </label>
+  </div>
+
+  <!-- TOOLS -->
+  <div class="section">
+    <button id="highlight">🖍 Highlight</button>
+    <button id="erase">🧽 Erase</button>
+    <button id="stop">✋ Stop</button>
+  </div>
+
+  <!-- EXPORT -->
+  <div class="section">
+    <button id="export">⬇ Export Highlights</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

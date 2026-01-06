@@ -1,0 +1,25 @@
+body {
+  width: 260px;
+  font-family: Arial, sans-serif;
+  padding: 10px;
+}
+
+.section {
+  margin-bottom: 12px;
+}
+
+button, select {
+  width: 100%;
+  margin-top: 6px;
+  padding: 6px;
+  cursor: pointer;
+}
+
+.file-label {
+  display: block;
+  padding: 8px;
+  background: #eee;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 4px;
+}
